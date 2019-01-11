@@ -1,0 +1,1 @@
+![](https://chemoalternatives.com/wp-content/uploads/2017/07/thermography-01b.jpg)
